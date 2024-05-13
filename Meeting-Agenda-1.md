@@ -1,7 +1,7 @@
 Date/Location: 01-may-2024 at 11:30 in library
 Information Updates/Reminders
 =============================
-* The next 6-8 weeks, we are going to work on a project.
+* The next 1-2 weeks, we are going to work on a project.
 * Everyone should be able to use git, github wiki’s, Trello, Slack.
 Decisions Needed
 ================
