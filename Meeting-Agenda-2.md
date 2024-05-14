@@ -1,5 +1,5 @@
 Meeting Agenda 2
-Date/Location: 08-May-2019 at 10:00pm in library
+Date/Location: 08-May-2019 at 10:00am in library
 Information Updates/Reminders
 =============================
 * The next 1-2 weeks, we are going to work on a project.
