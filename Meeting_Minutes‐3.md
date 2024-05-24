@@ -12,7 +12,7 @@ To complete all individule parts and check all the project.
 create Discord
 [Each action has Target Date, Personal(s), action outcome]
 
-#    Action                Allocated team member(s)    Dead line
-#  Action 1                     Dip                   22-05-2024
-#  Action 2                     Tanvir                22-05-2024
-#  Action 3                     Dip,Tanvir            24-05-2024 
+   Action                Allocated team member(s)    Dead line
+ Action 1                     Dip                   22-05-2024
+ Action 2                     Tanvir                22-05-2024
+ Action 3                     Dip,Tanvir            24-05-2024 
