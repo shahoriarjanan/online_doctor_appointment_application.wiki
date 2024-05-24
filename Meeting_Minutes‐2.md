@@ -8,6 +8,8 @@ Create Trello board ....
 Create GitHub repo......
 create Discord
 make SRS
+
+
 [Each action has Target Date, Personal(s), action outcome]
 
   Action                Allocated team member(s)    Dead line
