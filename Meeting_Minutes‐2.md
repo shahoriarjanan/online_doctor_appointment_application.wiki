@@ -1,4 +1,10 @@
-Date/Location: 08-05-2024, LOCATION: NSU library Attendees: Md. Shahoriar Jaman Dip, Tanvir Islam Start Time: 10:00 am End Time: 2:00 pm
+Date/Location: 08-05-2024,
+
+ LOCATION: NSU library Attendees: Md. Shahoriar Jaman Dip, Tanvir Islam 
+
+Start Time: 10:00 am
+
+ End Time: 2:00 pm
 
  Decisions
 To create Terllo board,github repo and discord  and and make SRS for our project.
